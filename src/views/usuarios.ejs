@@ -1,0 +1,32 @@
+<%- include('templates/header.ejs') %>
+    <main>
+        <h1>
+            <%= titulo %>
+        </h1>
+
+        <section>
+
+
+            <div class="flexContainer">
+                <% usuarios.forEach(({name,username,email})=> { %>
+
+                    <article>
+                        <h3>
+                            <%= name %>
+                        </h3>
+                        <p>
+                            <%= username %>
+                        </p>
+                        <p>
+                            <%= email %>
+                        </p>
+                    </article>
+
+                    <% }) %>
+
+            </div>
+        </section>
+    </main>
+
+
+    <%- include('templates/footer.ejs') %>
